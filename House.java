@@ -28,7 +28,7 @@ public class House
     }
 
     public String isForSale() {
-        temp = "";
+        String temp = "";
         if (forsale == true) {
             temp = "This house is for sale.";
         } else {
@@ -64,8 +64,8 @@ public class House
     }
 
     //create a toString method
-    public toString() {
-        sale = "";
+    public String toString() {
+        String sale = "";
 
         if (forsale == true) {
             sale = "for sale";
@@ -73,7 +73,7 @@ public class House
             sale = "not for sale";
         }
 
-        return address + " is " + sale + ", has " + bedrooms + " bedroom(s) " + ", and " + sqrft + "square feet.";
+        return address + " is " + sale + ", has " + bedrooms + " bedroom(s) " + ", and is " + sqrft + " square feet.";
     }
 
     //create a .equals method
