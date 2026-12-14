@@ -39,7 +39,7 @@ public class House
     }
 
     public String getBedrooms() {
-        return "This house has " + bedrooms + "bedrooms.";
+        return "This house has " + bedrooms + " bedrooms.";
     }
 
     public String getSqrft() {
@@ -77,7 +77,7 @@ public class House
     }
 
     //create a .equals method
-
+    
     //public int printShowingSchedule(int startHour, int endHour, int showingMinutes)
     /*create a method that prints the showing schedule
     * by asking the user for a showing start time, showing
