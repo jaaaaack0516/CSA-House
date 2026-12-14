@@ -5,11 +5,17 @@ public class HouseRunner
         
         //create 3 house objects (one with default values)
         House normal = new House();
+        House mansion = new House("2153 Kingfisher Ave", true, 8, 8000);
+        House lake = new House("9178 Blue Lagoon Rd", false, 3, 1200);
+
         //compare two houses to each other and print the result
+        
 
         //print one of the houses' instance variables
+        mansion.getBedrooms();
 
         //change an instance variable for one of the houses
+        lake.setForSale(true);
 
         //print one of the houses' descriptions
         System.out.println(normal);
