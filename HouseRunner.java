@@ -7,10 +7,10 @@ public class HouseRunner
         House normal = new House();
         House mansion = new House("2153 Kingfisher Ave", true, 8, 8000);
         House lake = new House("9178 Blue Lagoon Rd", false, 3, 1200);
-
+        
         //compare two houses to each other and print the result
-        // mansion.equals(normal);
-
+        System.out.println(lake.equals(mansion));
+        
         //print one of the houses' instance variables
         System.out.println(mansion.getBedrooms());
 
