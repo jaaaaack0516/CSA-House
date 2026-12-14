@@ -77,7 +77,25 @@ public class House
     }
 
     //create a .equals method
-    
+    @Override
+    public boolean equals(Object obj) {
+
+        if (this == obj) {
+            return true;
+        }
+
+        if (obj == null || this.getClass() != obj.getClass()) {
+            return false;
+        }
+
+        House other = (House) obj;
+        
+        return this.address.equals(other.address) &&
+            this.forsale.equals(other.forsale) &&
+            this.bedrooms == other.bedrooms &&
+            this.sqrft == other.sqrft;
+    }
+
     //public int printShowingSchedule(int startHour, int endHour, int showingMinutes)
     /*create a method that prints the showing schedule
     * by asking the user for a showing start time, showing
