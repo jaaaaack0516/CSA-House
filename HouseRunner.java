@@ -4,7 +4,7 @@ public class HouseRunner
     {
         
         //create 3 house objects (one with default values)
-
+        House normal = new House();
         //compare two houses to each other and print the result
 
         //print one of the houses' instance variables
@@ -12,8 +12,7 @@ public class HouseRunner
         //change an instance variable for one of the houses
 
         //print one of the houses' descriptions
-
-
+        System.out.println(normal);
     }
 }
 
