@@ -102,4 +102,11 @@ public class House
     * end time, and how long each showing will last. Return the
     * number of possible showings during that time frame.
     */
+    public String printShowingSchedule(int startHour, int endHour, int showingMinutes) {
+        int time = endHour - startHour;
+
+        int showings = (int) time*60 / showingMinutes;
+
+        return "You can have " + String.valueOf(showings) + " showings between " + String.valueOf(startHour) + " and " + String.valueOf(endHour) + ".";
+    }
 }
