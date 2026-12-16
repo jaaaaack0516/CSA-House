@@ -19,6 +19,8 @@ public class HouseRunner
 
         //print one of the houses' descriptions
         System.out.println(normal);
+
+        System.out.println(lake.printShowingSchedule(8, 13, 30));
     }
 }
 
